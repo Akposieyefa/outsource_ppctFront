@@ -1,0 +1,32 @@
+/* Custom style */
+.input-flex {
+  display: flex;
+  align-items: center;
+}
+.input-flex .if-inputs {
+  border: 1px solid #dbe0e6;
+  border-radius: 5px;
+  display: flex;
+  width: 100%;
+}
+.input-flex input {
+  border: none;
+  border-left: 1px solid #dbe0e6;
+  border-radius: 0;
+  border-top-right-radius: 5px;
+  border-bottom-right-radius: 5px;
+}
+.input-flex .measurement {
+  margin-left: 6px;
+  width: 80px;
+}
+.input-flex .select2-container--default .select2-selection--single {
+  border: none !important;
+}
+.border-danger .select2-container--default .select2-selection--single {
+  border-color: #dc3545;
+}
+.input-errors {
+  color: #dc3545;
+  font-size: 0.875em;
+}

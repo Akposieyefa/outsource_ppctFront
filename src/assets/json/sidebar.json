@@ -1,0 +1,205 @@
+[
+  {
+    "tittle": "",
+    "showAsTab": true,
+    "separateRoute": false,
+    "menu": [
+      {
+        "menuValue": "Home",
+        "active_link": "dashboard",
+        "route": "/dashboard",
+        "hasSubRoute": false,
+        "showSubRoute": false,
+        "icon": "grid"
+      },
+      {
+        "menuValue": "Summary",
+        "icon": "box",
+        "active_link": "/summary",
+        "route": "/summary",
+        "hasSubRoute": false,
+        "showSubRoute": false
+      },
+      {
+        "menuValue": "Pricing",
+        "icon": "plus-square",
+        "active_link": "pricing",
+        "hasSubRoute": true,
+        "showSubRoute": false,
+        "subMenus": [
+          {
+            "menuValue": "Search",
+            "route": "/pricing/search"
+          },
+          {
+            "menuValue": "Gravure Single Run",
+            "route": "/pricing/gravure-single-run"
+          },
+          {
+            "menuValue": "Gravure Family Run",
+            "route": "/pricing/gravure-family-run"
+          },
+          {
+            "menuValue": "Multi Process",
+            "route": "/pricing/multi-process"
+          },
+          {
+            "menuValue": "Approval ",
+            "route": "/pricing/approval"
+          }
+        ]
+      },
+      {
+        "menuValue": "Report",
+        "icon": "message-square",
+        "hasSubRoute": false,
+        "showSubRoute": false,
+        "active_link": "/inventory/expired-products",
+        "route": "/inventory/expired-products",
+        "subRoutes": []
+      },
+      {
+        "menuValue": "Global Change",
+        "icon": "trending-down",
+        "hasSubRoute": false,
+        "showSubRoute": false,
+        "active_link": "/inventory/low-stocks",
+        "route": "/inventory/low-stocks",
+        "subRoutes": []
+      },
+      {
+        "menuValue": "Simulation",
+        "icon": "codepen",
+        "hasSubRoute": true,
+        "showSubRoute": false,
+        "active_link": "simulation",
+        "subMenus": [
+          {
+            "menuValue": "Price per Volume",
+            "route": "/simulation/price-per-volume"
+          },
+          {
+            "menuValue": "Price Simulation",
+            "route": "/simulation/price-simulation"
+          },
+          {
+            "menuValue": "Upload File",
+            "route": "/simulation/upload-file"
+          },
+          {
+            "menuValue": "Annual Simulation",
+            "route": "/simulation/annual-simulation"
+          },
+          {
+            "menuValue": "Dashboard Simulation",
+            "route": "/simulation/dashboard-simulation"
+          },
+          {
+            "menuValue": "NPI Costing Simulation",
+            "route": "/simulation/npi-costing-simulation"
+          }
+        ]
+      },
+      {
+        "menuValue": "Master Setup",
+        "icon": "file-text",
+        "active_link": "master-setup",
+        "hasSubRoute": true,
+        "showSubRoute": false,
+        "subMenus": [
+          {
+            "menuValue": "Brand",
+            "route": "/master-setup/brands"
+          },
+          {
+            "menuValue": "Country",
+            "route": "/master-setup/countries"
+          },
+          {
+            "menuValue": "Cigarette Pack Size",
+            "route": "/master-setup/cigarette-pack-size"
+          },
+          {
+            "menuValue": "Currency",
+            "route": "/master-setup/currency"
+          },
+          {
+            "menuValue": "Exchange Rate",
+            "route": "/master-setup/exchange-rates"
+          },
+          {
+            "menuValue": "Manufacturing Site",
+            "route": "/master-setup/manufacturing-sites"
+          },
+          {
+            "menuValue": "Pack Type",
+            "route": "/master-setup/pack-types"
+          },
+          {
+            "menuValue": "Profile",
+            "route": "/master-setup/profiles"
+          },
+          {
+            "menuValue": "Packaging Quantity",
+            "route": "/master-setup/packaging-quantities"
+          },
+          {
+            "menuValue": "Substrate Sub Type",
+            "route": "/master-setup/substrate-sub-types"
+          }
+        ]
+      },
+      {
+        "menuValue": "Machine",
+        "icon": "tag",
+        "hasSubRoute": false,
+        "showSubRoute": false,
+        "active_link": "/machines",
+        "route": "/machines",
+        "subRoutes": []
+      },
+      {
+        "menuValue": "Raw Material",
+        "icon": "speaker",
+        "hasSubRoute": true,
+        "showSubRoute": false,
+        "active_link": "raw-material",
+        "subMenus": [
+          {
+            "menuValue": "Foil",
+            "route": "/raw-material/foils"
+          },
+          {
+            "menuValue": "Ink",
+            "route": "/raw-material/inks"
+          },
+          {
+            "menuValue": "Ink Family Type",
+            "route": "/raw-material/ink-family-type"
+          },
+          {
+            "menuValue": "Substrate Master",
+            "route": "/raw-material/substrate-master"
+          }
+        ]
+      },
+      {
+        "menuValue": "Account",
+        "icon": "layers",
+        "hasSubRoute": true,
+        "showSubRoute": false,
+        "active_link": "account",
+        "subMenus": [
+          {
+            "menuValue": "My Account",
+            "route": "/account/my-account"
+          },
+          {
+            "menuValue": "Change Security Question",
+            "route": "/account/change-security-question"
+          }
+        ]
+      }
+    ]
+  }
+]

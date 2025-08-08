@@ -1,0 +1,40 @@
+# Docs for the Azure Web Apps Deploy action: https://github.com/Azure/webapps-deploy
+# More GitHub Actions for Azure: https://github.com/Azure/actions
+
+name: Azure Build and deploy Node.js app to Azure Web App - ppct(dev)
+
+on:
+  push:
+    branches:
+      - dev
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      - uses: actions/checkout@v2
+
+      - name: Set up Node.js version
+        uses: actions/setup-node@v1
+        with:
+          node-version: "18.x"
+
+      - name: npm install, build, and test
+        run: |
+          Copy-Item -Path ".env.staging" -Destination ".env" -Force
+          Copy-Item -Path ".env.staging" -Destination ".env.production" -Force
+          npm install -g yarn
+          yarn
+          yarn run build
+          Copy-Item -Path "web.config" -Destination "dist/web.config" -Force
+
+      - name: "Deploy to Azure Web App"
+        id: deploy-to-webapp
+        uses: azure/webapps-deploy@v2
+        with:
+          app-name: "ppct"
+          slot-name: "dev"
+          publish-profile: ${{ secrets.AZUREAPPSERVICE_PPCT_PROD_PROFILE }}
+          package: dist
