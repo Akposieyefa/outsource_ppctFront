@@ -16,6 +16,10 @@ import Profiles from "@/views/pages/master-setup/profile/index.vue";
 import CreateOrEditProfile from "@/views/pages/master-setup/profile/createOrEdit.vue";
 import SubstrateSubTypes from "@/views/pages/master-setup/substrate-sub-type/index.vue";
 import CreateOrEditSubstrateSubType from "@/views/pages/master-setup/substrate-sub-type/createOrEdit.vue";
+
+
+
+
 const routes = [
   {
     name: "substrate-sub-types",
